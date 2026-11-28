@@ -35,8 +35,8 @@
     "@typescript-eslint/parser": "^8.74.0",
     "@vitest/coverage-v8": "^5.1.2",
     "cross-env": "^10.1.0",
-    "eslint": "^10.15.0",
-    "eslint-plugin-jsdoc": "^65.5.7",
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^65.6.0",
     "eslint-plugin-tsdoc": "^0.5.4",
     "globals": "^17.14.0",
     "jsdoc": "^4.0.5",
@@ -53,7 +53,7 @@
   "dependencies": {
     "@rljson/hash": "0.0.22",
     "@rljson/json": "0.0.23",
-    "@rljson/rljson": "0.0.90",
+    "@rljson/rljson": "0.0.91",
     "object-traversal": "^1.0.1"
   },
   "packageManager": "pnpm@10.11.0"
