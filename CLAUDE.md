@@ -2,7 +2,8 @@
 
 Converts flat/tree-shaped textual data (JSON) into the layer-based RLJSON data
 model via a declarative **Decompose Chart**. The public surface is centered on
-`fromJson(json, chart)` ([src/converter.ts](src/converter.ts)), plus
+`fromJson(json, chart)` ([src/converter.ts](src/converter.ts)), its inverse
+`toJson(rljson, chart)` ([src/to-json.ts](src/to-json.ts)), plus
 `findSliceIdCollisions(json, chart)`, a read-only check that reports the same
 sliceId collisions `fromJson` would warn about, grouped per component.
 

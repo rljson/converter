@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+### toJson gives an Rljson back as JSON
+
+- `toJson(rljson, chart)` converts an Rljson made by `fromJson` back into
+  the items it was made from, in the order of their slice ids. Only what the
+  chart reads comes back: properties the chart does not name, and values
+  `fromJson` leaves out (`0`, `false`, `''` unless `keepFalsy`), are
+  missing, and a slice id made of several properties is not written as a
+  property.
+- `DecomposeChart._single` marks a sub-type whose `_path` holds one object
+  instead of a list. `fromJson` ignores it, `toJson` writes one object.
+- The helpers that name tables (`sliceIdsName`, `pluralize`,
+  `componentsName`) moved from `converter.ts` to `names.ts`.
+
 ### The rljson DNA 0.4.0: docs language first, no prompts hook
 
 - `@rljson/dna-rljson` 0.4.0, on dna-gg 2.0: the guides and templates of the
