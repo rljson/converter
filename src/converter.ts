@@ -34,6 +34,8 @@ import {
 
 import { traverse } from 'object-traversal';
 
+import { componentsName, pluralize, sliceIdsName } from './names.ts';
+
 /* v8 ignore start -- @preserve */
 export class Converter {
   static get example(): Converter {
@@ -48,6 +50,12 @@ export type DecomposeChart = {
   _path?: string;
   _types?: DecomposeChart[];
   _skipLayerCreation?: string[];
+  /**
+   * Set on a sub-type whose `_path` holds one object instead of a list.
+   * `fromJson` reads both the same way and ignores the flag; `toJson` writes
+   * one object instead of a list of one.
+   */
+  _single?: boolean;
 } & Json;
 
 export type DecomposeChartComponentPropertyDef = {
@@ -109,19 +117,6 @@ const createInsertHistoryTable = (tableKey: string): Rljson => ({
     _data: [],
   },
 });
-
-const sliceIdsName = (type: string) =>
-  type ? type.toLowerCase() + 'SliceId' : 'sliceId';
-
-// Leave already-plural names alone so repeated conversion does not create
-// names like 'blockPartses' from an input already shaped as 'blockParts'.
-// A consonant followed by 'y' takes '-ies' ('legacy' -> 'legacies'), a vowel
-// followed by 'y' keeps a plain '-s' ('key' -> 'keys').
-const pluralize = (name: string) => {
-  if (name.endsWith('s')) return name;
-  if (/[^aeiou]y$/i.test(name)) return `${name.slice(0, -1)}ies`;
-  return `${name}s`;
-};
 
 const createSliceIdsTableCfg = (type: string): TableCfg => ({
   key: sliceIdsName(type),
@@ -421,13 +416,6 @@ const synthesizeObjectFromPath = (
   }
   return obj;
 };
-
-const componentsName = (layerName: string, objName?: string) =>
-  objName
-    ? `${objName.toLowerCase()}${
-        layerName.charAt(0).toUpperCase() + layerName.slice(1)
-      }`
-    : layerName.toLowerCase();
 
 // Pass keys array instead of splitting every time
 const nestedProperty = (

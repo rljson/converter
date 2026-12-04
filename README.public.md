@@ -457,6 +457,33 @@ Explicit reference columns (`sliceId@Type` / `compKey@Type`) are
 unaffected by this — they still resolve to empty arrays for a type with no
 data, exactly as before.
 
+## toJson
+
+`toJson(rljson, chart)` is the inverse of `fromJson`: it reads the cake, the
+layers and the relations of an Rljson made with the same chart and gives back
+the items of the root type, in the order of their slice ids.
+
+```ts
+const rljson = fromJson(json, chart);
+const items = toJson(rljson, chart); // an array, like `json` as a list
+```
+
+What comes back is what the chart reads:
+
+- Properties the chart does not name are not in the Rljson and stay missing.
+- `fromJson` leaves out falsy values (`0`, `false`, `''`) unless the property
+  sets `keepFalsy`; they stay missing.
+- A `_sliceId` that is a path is written as that property if the item lacks
+  it. A slice id made of several properties, or computed from the content,
+  is not written.
+- The items of a sub-type come back at its `_path` as a list. Mark the
+  sub-type `_single: true` if `_path` holds one object; `fromJson` ignores
+  the flag.
+- References to sub-types (`sliceId@Type`, `component@Type`) are rebuilt from
+  the sub-types and are not properties.
+- A component created with `_skipLayerCreation` is only reached through the
+  component that holds it.
+
 ## Example
 
 [src/example.ts](src/example.ts)

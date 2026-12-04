@@ -6,3 +6,4 @@
 
 export * from './converter.ts';
 export * from './example.ts';
+export * from './to-json.ts';
