@@ -78,44 +78,44 @@
   "lengthInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "yxeqmaxbLbtHEOW0nwvmR_",
-    "_hash": "xVXoV5x0g096niQgmA2cJH"
+    "tableCfg": "KULVzpEDleCP7T9DHPpNlb",
+    "_hash": "k6WR000CSVe4-Vd1lxGXAL"
   },
   "widthInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "cKjTxi6RYGNWjG4SR1wZ-0",
-    "_hash": "vd1_9L5AzFmyxE_avGqk8f"
+    "tableCfg": "y5KbG2oyZQehqWyeCwGh16",
+    "_hash": "LcEV9-l39WqAreW-JbR76P"
   },
   "heightInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "QgXrLDcqTIcO24z_8CnA73",
-    "_hash": "rps6M0Nirjqz5qVPdmBvnC"
+    "tableCfg": "h7nQYmJVlP77zLV0R6u1l8",
+    "_hash": "L6RxxnMY1c1Gft1M_mVElT"
   },
   "dimensionInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "DV-sOTxDtQ7JApQm5WUM7r",
-    "_hash": "rPywa8FTrPLZwpmTcY0ZCf"
+    "tableCfg": "XFjFq1F9FE866vVSBcT-uC",
+    "_hash": "7Hp57IiSwjhp78z8xR6sGi"
   },
   "dimensionLayerInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "JlPO4ABG5h4qm_HHRbmyXb",
-    "_hash": "jXvBh3FliN0Hqz-yxbi_Eu"
+    "tableCfg": "e9n9Dbp9xqO9LBC2FVC8-g",
+    "_hash": "VQxN2iueWp38x_Fe37PUtA"
   },
   "cakeInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "3cOCcAAB65wojrC2nJw_Ds",
-    "_hash": "V14Z63DbIewIFOZjrLe_FX"
+    "tableCfg": "VYzqqcu1iL4g5EBo224dIu",
+    "_hash": "s5Vc7OrZYh6btKx0p1cEPz"
   },
   "sliceIdInsertHistory": {
     "_type": "insertHistory",
     "_data": [],
-    "tableCfg": "fHMgHWYdgp_MgMqDdxAwdd",
-    "_hash": "xYBP945uISG107mSux8wkC"
+    "tableCfg": "1eblNsTBe8zh4u4wZiE8Jn",
+    "_hash": "FJ0kPM1pgulYUjDNibRV3M"
   },
   "cakeEdits": {
     "_type": "edits",
@@ -132,8 +132,8 @@
   "cakeEditHistory": {
     "_type": "editHistory",
     "_data": [],
-    "_hash": "YAQqZvDJq990ASR1jcSoTy",
-    "tableCfg": "br6Gh7cYwZ-BzuTIvvIdrG"
+    "_hash": "zz5oZ4lobFxt5Yit5wte0_",
+    "tableCfg": "JXTOLbE0YRKOUBShzeXinj"
   },
   "cake": {
     "_type": "cakes",
@@ -270,12 +270,26 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "JlPO4ABG5h4qm_HHRbmyXb"
+        "_hash": "e9n9Dbp9xqO9LBC2FVC8-g"
       },
       {
         "key": "length",
@@ -358,12 +372,26 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "yxeqmaxbLbtHEOW0nwvmR_"
+        "_hash": "KULVzpEDleCP7T9DHPpNlb"
       },
       {
         "key": "width",
@@ -446,12 +474,26 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "cKjTxi6RYGNWjG4SR1wZ-0"
+        "_hash": "y5KbG2oyZQehqWyeCwGh16"
       },
       {
         "key": "height",
@@ -534,12 +576,26 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "QgXrLDcqTIcO24z_8CnA73"
+        "_hash": "h7nQYmJVlP77zLV0R6u1l8"
       },
       {
         "key": "dimension",
@@ -651,12 +707,26 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "DV-sOTxDtQ7JApQm5WUM7r"
+        "_hash": "XFjFq1F9FE866vVSBcT-uC"
       },
       {
         "key": "cake",
@@ -760,12 +830,26 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "3cOCcAAB65wojrC2nJw_Ds"
+        "_hash": "VYzqqcu1iL4g5EBo224dIu"
       },
       {
         "key": "cakeEdits",
@@ -879,12 +963,26 @@
             "titleLong": "Previous Values",
             "titleShort": "Previous",
             "_hash": "7M8j7b_kcQ6SsWVzcs62fr"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": true,
-        "_hash": "br6Gh7cYwZ-BzuTIvvIdrG"
+        "_hash": "JXTOLbE0YRKOUBShzeXinj"
       },
       {
         "key": "sliceId",
@@ -981,15 +1079,29 @@
             "titleLong": "Client Timestamp",
             "titleShort": "Timestamp",
             "_hash": "mI4GW4A-kgoF3gpk3ktkrc"
+          },
+          {
+            "key": "user",
+            "type": "number",
+            "titleLong": "User",
+            "titleShort": "User",
+            "_hash": "3HV8gnmXzYRhuieSxEZ8dh"
+          },
+          {
+            "key": "context",
+            "type": "json",
+            "titleLong": "Context",
+            "titleShort": "Context",
+            "_hash": "Hw0FzAmFvFQ0uMseOuoQcf"
           }
         ],
         "isHead": false,
         "isRoot": false,
         "isShared": false,
-        "_hash": "fHMgHWYdgp_MgMqDdxAwdd"
+        "_hash": "1eblNsTBe8zh4u4wZiE8Jn"
       }
     ],
-    "_hash": "kZ5GoxpFFvk8SXapELZJ6n"
+    "_hash": "jmoSHFhrG6ug458GvTPx78"
   },
-  "_hash": "HQt2N6r3YyhjE_vHo0-q37"
+  "_hash": "_ONuwOU8WR7VbhTKXk5J0Z"
 }
