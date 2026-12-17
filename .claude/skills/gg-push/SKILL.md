@@ -1,6 +1,6 @@
 ---
 name: gg-push
-description: Pushes the ticket's commits with `gg do push`. Use when the user says "/gg-push" or asks to push the current ticket.
+description: Pushes the ticket's commits with `gg do push` and follows what the project management repo of the ticket says to do after the push. Use when the user says "/gg-push" or asks to push the current ticket.
 ---
 
 # Push
@@ -18,6 +18,14 @@ repos that still carry uncommitted work. If it reports such a repo, run
 It upgrades no dependency — the nightly build (`gg do maintain --nightly`)
 does. Only when the ticket needs a newer version right away, push with
 `gg do push --upgrade`.
+
+## After the push
+
+Right after a successful `gg do push`: if the ticket has a project
+management repo, follow what its `doc/en/guides/pm-repo-guide.md` says to
+do once a ticket is pushed. If the repo has no such guide, or the guide
+says nothing about it, do nothing. If that changed files, commit and push
+again.
 
 ## Important
 
