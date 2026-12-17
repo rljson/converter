@@ -45,9 +45,9 @@ src/systemat-out.json
 !.gg/gg.json
 
 # dna-readme
-/doc/*/guides/
-/doc/*/templates/
+/doc/
 /scripts/
 
 # dna-gg
+/doc/*/guides/
 /CLAUDE.md
