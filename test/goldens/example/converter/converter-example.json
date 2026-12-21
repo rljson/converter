@@ -10,8 +10,8 @@
         "_hash": "gaY8E_pzUVZYJT1RTMWsrh"
       }
     ],
-    "_hash": "ekKnDKdeDrKE0XGLVTVcJk",
-    "tableCfg": "4yM_dWqrCcWxWyt93d4LJx"
+    "_hash": "dkD0cfxxth9OXT2DmozRy-",
+    "tableCfg": "e_K7VMZgqhLN-af4SWSvtR"
   },
   "carGeneral": {
     "_data": [
@@ -29,8 +29,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "4fYETryLGhFHx99jy8omr6",
-    "tableCfg": "fNc9HXghdZ6QX2ynxK4iIU"
+    "_hash": "YSWBlIJ1AdtsEwoH-9W2BG",
+    "tableCfg": "_kpqq7i3Bv4uU2ni4ggLnv"
   },
   "carTechnical": {
     "_data": [
@@ -48,8 +48,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "1d_OxS_24qR57Y5blFf6-T",
-    "tableCfg": "LSWJucmlZQkNFL6irhhSZ-"
+    "_hash": "u7U8os0XscXcfX57vwSkyK",
+    "tableCfg": "dj45lnmv2EB9ii023-rjn8"
   },
   "carColor": {
     "_data": [
@@ -67,8 +67,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "HjDI6rEGwY6BgybTDZk1AM",
-    "tableCfg": "xHXYV0bki9Mpg6n2R_yDRc"
+    "_hash": "recQE5pSNs4Jw3ALcxt0lu",
+    "tableCfg": "ac0ran1TYF4IeQIhrlBxvh"
   },
   "carWheel": {
     "_data": [
@@ -77,8 +77,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "c_ySEu8KR7PXX4w7HcYDST",
-    "tableCfg": "0X24UNCGDXSggM4MX0lZGD"
+    "_hash": "cj8Duj9AbP_GI_EyeISO4t",
+    "tableCfg": "XfXBQkGW0Pv4WdZ_c9zhF0"
   },
   "carGeneralLayer": {
     "_type": "layers",
@@ -270,8 +270,8 @@
         "_hash": "knfhxEJstME_7vqs2O-YLn"
       }
     ],
-    "_hash": "ipQOcidxRKDyTEfnTx6RVb",
-    "tableCfg": "wjgY5U16bIBO8WK_y62xco"
+    "_hash": "MVEHGMmBenczaefjLy2nlx",
+    "tableCfg": "Ec__skZHZ3vQpnIY5gsQlv"
   },
   "carWheelsLayer": {
     "_type": "layers",
@@ -322,8 +322,8 @@
         "_hash": "JPP7A-skpEe1KuDS11mtBH"
       }
     ],
-    "_hash": "-ZquS8gk3fLbZkx5z8Ob6O",
-    "tableCfg": "clXgzWlqks0NILXjfnhvLE"
+    "_hash": "n4jp_huyJBUGPl1Z3ojhNU",
+    "tableCfg": "JXJ9jtLstfP1qYu1ryZCzc"
   },
   "wheelBrand": {
     "_data": [
@@ -333,8 +333,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "hFU7_6QCNkKGOeq-ITeEeF",
-    "tableCfg": "zMK95q_5KOvnvfbbWPtwBR"
+    "_hash": "EdKKefIjti_TW3mhYUZEwM",
+    "tableCfg": "SZJmcV78YDlNnqUuu6PrPk"
   },
   "wheelDimension": {
     "_data": [
@@ -348,8 +348,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "7xiip3G5nczs9vyue6QEqn",
-    "tableCfg": "_MbavmAP6R0tsRZlG5DiSt"
+    "_hash": "6sb3M0T7wPP01YEWozxiOy",
+    "tableCfg": "3CAFy37M9cB0f9f3U4A6gy"
   },
   "wheelBrandLayer": {
     "_type": "layers",
@@ -1036,16 +1036,16 @@
           },
           {
             "key": "doors",
-            "type": "string",
+            "type": "number",
             "titleLong": "Doors",
             "titleShort": "doors",
-            "_hash": "TdQr0hKVnWCopBLNuC-b6u"
+            "_hash": "RWhes3hIg5jOXJlKSkaCYk"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "fNc9HXghdZ6QX2ynxK4iIU"
+        "isShared": true,
+        "_hash": "_kpqq7i3Bv4uU2ni4ggLnv"
       },
       {
         "key": "carGeneralInsertHistory",
@@ -1152,16 +1152,16 @@
           },
           {
             "key": "gears",
-            "type": "string",
+            "type": "number",
             "titleLong": "Gears",
             "titleShort": "gears",
-            "_hash": "l-yae3EHrjUE1gnmMaNq9D"
+            "_hash": "xtrd-jye-NEUbZOPFPZAam"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "LSWJucmlZQkNFL6irhhSZ-"
+        "isShared": true,
+        "_hash": "dj45lnmv2EB9ii023-rjn8"
       },
       {
         "key": "carTechnicalInsertHistory",
@@ -1276,8 +1276,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "xHXYV0bki9Mpg6n2R_yDRc"
+        "isShared": true,
+        "_hash": "ac0ran1TYF4IeQIhrlBxvh"
       },
       {
         "key": "carColorInsertHistory",
@@ -1392,8 +1392,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "0X24UNCGDXSggM4MX0lZGD"
+        "isShared": true,
+        "_hash": "XfXBQkGW0Pv4WdZ_c9zhF0"
       },
       {
         "key": "carWheelInsertHistory",
@@ -1764,8 +1764,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "4yM_dWqrCcWxWyt93d4LJx"
+        "isShared": true,
+        "_hash": "e_K7VMZgqhLN-af4SWSvtR"
       },
       {
         "key": "carSliceIdInsertHistory",
@@ -1871,8 +1871,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "wjgY5U16bIBO8WK_y62xco"
+        "isShared": true,
+        "_hash": "Ec__skZHZ3vQpnIY5gsQlv"
       },
       {
         "key": "carWheelsInsertHistory",
@@ -2384,8 +2384,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "zMK95q_5KOvnvfbbWPtwBR"
+        "isShared": true,
+        "_hash": "SZJmcV78YDlNnqUuu6PrPk"
       },
       {
         "key": "wheelBrandInsertHistory",
@@ -2486,8 +2486,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "_MbavmAP6R0tsRZlG5DiSt"
+        "isShared": true,
+        "_hash": "3CAFy37M9cB0f9f3U4A6gy"
       },
       {
         "key": "wheelDimensionInsertHistory",
@@ -2858,8 +2858,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "clXgzWlqks0NILXjfnhvLE"
+        "isShared": true,
+        "_hash": "JXJ9jtLstfP1qYu1ryZCzc"
       },
       {
         "key": "wheelSliceIdInsertHistory",
@@ -2940,7 +2940,7 @@
         "_hash": "zB74GAEhiMl6eHYpeJedB7"
       }
     ],
-    "_hash": "k3A_Lw7siI8ECoLwrxitj2"
+    "_hash": "Wg0ymEmShz2sUSM9aA2Hn5"
   },
-  "_hash": "dC8h7iPSfKUfw-K-3Ym_F_"
+  "_hash": "sLAvi76Yf76dCLDtPkN0oc"
 }

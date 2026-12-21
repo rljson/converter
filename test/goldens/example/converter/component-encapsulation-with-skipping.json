@@ -9,8 +9,8 @@
         "_hash": "kDDxr90W7nJNEn8p2X5Hbl"
       }
     ],
-    "_hash": "hGuo3Hv9dHyOqC8sOFXrzD",
-    "tableCfg": "RZTg2Ienhp2gd_mjN4CE0u"
+    "_hash": "50d83xF1Thm8qgQ5ssWgs-",
+    "tableCfg": "AKnkORm5ZYt43L4xsV8pEP"
   },
   "length": {
     "_data": [
@@ -20,8 +20,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "wOq6DHm-SUAMAwQu5um7GO",
-    "tableCfg": "O75bH48JFQPPkZG5ZEEee0"
+    "_hash": "VwZamy1azBZrWbj-YakFYj",
+    "tableCfg": "gVVNaRsmpr7nDNntUDiw2j"
   },
   "width": {
     "_data": [
@@ -31,8 +31,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "UXD0EzihtX9yvUQ6dZf8SY",
-    "tableCfg": "ST1aUCL0VOHobMs1wGi3hf"
+    "_hash": "FczLlt6hvpMke2ZCsMGOzG",
+    "tableCfg": "C9meMo8nmqonVrdv7lrsmz"
   },
   "height": {
     "_data": [
@@ -42,8 +42,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "iAZZOWRW5gzDjDf0dgT9cr",
-    "tableCfg": "89tbXojUMw5G0cSqzltGWU"
+    "_hash": "z4w5v8u3tfhBn_nzKvdVtk",
+    "tableCfg": "UrMkLaG63VCXeigYcUfZAE"
   },
   "dimension": {
     "_data": [
@@ -55,8 +55,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "eLTVFX7ijHuYXl8_JRdCsz",
-    "tableCfg": "vGUlnGO3d6UgCgrcEiu2Jj"
+    "_hash": "RaXJMFeCK359Wnolr4LqUT",
+    "tableCfg": "UUgpPMSgu-VJCmxGV3jZVB"
   },
   "dimensionLayer": {
     "_type": "layers",
@@ -304,16 +304,16 @@
           },
           {
             "key": "length",
-            "type": "string",
+            "type": "number",
             "titleLong": "Length",
             "titleShort": "length",
-            "_hash": "2Kme74xf2-jm7mYI0no6Nc"
+            "_hash": "tDzHDbDNI1ZH4qG0LS6oss"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "O75bH48JFQPPkZG5ZEEee0"
+        "isShared": true,
+        "_hash": "gVVNaRsmpr7nDNntUDiw2j"
       },
       {
         "key": "lengthInsertHistory",
@@ -406,16 +406,16 @@
           },
           {
             "key": "width",
-            "type": "string",
+            "type": "number",
             "titleLong": "Width",
             "titleShort": "width",
-            "_hash": "baaV8n1VJPDqU56VS1vk9O"
+            "_hash": "VOw_HLVhdEWNDTPbBbqAtl"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "ST1aUCL0VOHobMs1wGi3hf"
+        "isShared": true,
+        "_hash": "C9meMo8nmqonVrdv7lrsmz"
       },
       {
         "key": "widthInsertHistory",
@@ -508,16 +508,16 @@
           },
           {
             "key": "height",
-            "type": "string",
+            "type": "number",
             "titleLong": "Height",
             "titleShort": "height",
-            "_hash": "ektPvbfw1vD33hNHKunU2K"
+            "_hash": "HZTIzG2BJyP7m9NbTEEC38"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "89tbXojUMw5G0cSqzltGWU"
+        "isShared": true,
+        "_hash": "UrMkLaG63VCXeigYcUfZAE"
       },
       {
         "key": "heightInsertHistory",
@@ -647,8 +647,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "vGUlnGO3d6UgCgrcEiu2Jj"
+        "isShared": true,
+        "_hash": "UUgpPMSgu-VJCmxGV3jZVB"
       },
       {
         "key": "dimensionInsertHistory",
@@ -1019,8 +1019,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "RZTg2Ienhp2gd_mjN4CE0u"
+        "isShared": true,
+        "_hash": "AKnkORm5ZYt43L4xsV8pEP"
       },
       {
         "key": "sliceIdInsertHistory",
@@ -1101,7 +1101,7 @@
         "_hash": "1eblNsTBe8zh4u4wZiE8Jn"
       }
     ],
-    "_hash": "jmoSHFhrG6ug458GvTPx78"
+    "_hash": "BR0lbKvv2rQ6zD8Nh54lhG"
   },
-  "_hash": "_ONuwOU8WR7VbhTKXk5J0Z"
+  "_hash": "fFEnki1Rp38C9YFt0tXjwA"
 }

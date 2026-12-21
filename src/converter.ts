@@ -149,7 +149,7 @@ const createSliceIdsTableCfg = (type: string): TableCfg => ({
   ],
   isHead: false,
   isRoot: false,
-  isShared: false,
+  isShared: true,
 });
 
 // Resolves a sliceId from an object, supporting nested paths via '/'.
@@ -678,6 +678,27 @@ const createComponentTableCfgs = (
         ? null
         : nestedProperty(data![0], componentProperty, chart, nestedRljson);
 
+      // A column the chart gives no type is typed by the first value the
+      // items have for it: a number or a boolean keeps its type, everything
+      // else stays `string`.
+      const hasType =
+        typeof componentProperty === 'object' &&
+        (componentProperty as DecomposeChartComponentPropertyDef).type !==
+          undefined;
+      const typeOfValues = (key: string, fallback: unknown) => {
+        if (hasType) return fallback;
+        for (const item of data!) {
+          const value = (
+            nestedProperty(item, componentProperty, chart, nestedRljson) as any
+          )?.[key];
+          if (value === null || value === undefined) continue;
+          return typeof value === 'number' || typeof value === 'boolean'
+            ? typeof value
+            : fallback;
+        }
+        return fallback;
+      };
+
       // Create column for each key in the propSkeleton
       const column = Object.entries(propSkeleton!).map(
         ([key, value]) =>
@@ -689,7 +710,7 @@ const createComponentTableCfgs = (
                 : 'string'
               : Array.isArray((sample as any)?.[key])
                 ? 'jsonArray'
-                : value,
+                : typeOfValues(key, value),
             titleLong: key.charAt(0).toUpperCase() + key.slice(1),
             titleShort: key,
             ref,
@@ -704,7 +725,7 @@ const createComponentTableCfgs = (
       columns,
       isHead: false,
       isRoot: false,
-      isShared: false,
+      isShared: true,
     };
     return [tableCfg];
   } else {
@@ -1119,7 +1140,7 @@ export const fromJson = (
       ],
       isHead: false,
       isRoot: false,
-      isShared: false,
+      isShared: true,
     };
 
     //Create relation components

@@ -5,6 +5,7 @@
 // found in the LICENSE file in the root of this package.
 
 import { hsh } from '@rljson/hash';
+import { Json } from '@rljson/json';
 import { BaseValidator, removeDuplicates, Validate } from '@rljson/rljson';
 
 import { describe, expect, it, vi } from 'vitest';
@@ -1988,6 +1989,101 @@ describe('From JSON', () => {
       phase: 'model',
       processed: 250,
       total: 250,
+    });
+  });
+});
+
+describe('Table configs that fit the data', () => {
+  // Links every table to its table config, so the validator checks the
+  // flags and the column types of each one.
+  const linked = (rljson: any) => {
+    const cfgs = new Map<string, string>(
+      rljson.tableCfgs._data.map((cfg: any) => [cfg.key, cfg._hash]),
+    );
+    const result: any = {};
+    for (const [key, table] of Object.entries<any>(rljson)) {
+      if (key.startsWith('_')) continue;
+      const cfg = cfgs.get(key);
+      result[key] = cfg
+        ? { ...table, _hash: undefined, _tableCfg: cfg }
+        : table;
+    }
+    return result;
+  };
+
+  const validate = async (rljson: any) => {
+    const v = new Validate();
+    v.addValidator(new BaseValidator());
+    return v.run(rljson);
+  };
+
+  it('pass the validator with every table linked to its config', async () => {
+    const rljson = fromJson(exampleFromJsonJson, exampleFromJsonDecomposeSheet);
+    expect(await validate(linked(rljson))).toStrictEqual({});
+  });
+
+  it('are shared where the converter defines them', () => {
+    const rljson = fromJson(
+      exampleFromJsonJson,
+      exampleFromJsonDecomposeSheet,
+    ) as any;
+    const flags = (key: string) => {
+      const { isRoot, isHead, isShared } = rljson.tableCfgs._data.find(
+        (cfg: any) => cfg.key === key,
+      );
+      return { isRoot, isHead, isShared };
+    };
+    const shared = { isRoot: false, isHead: false, isShared: true };
+    expect(flags('carSliceId')).toEqual(shared);
+    expect(flags('carGeneral')).toEqual(shared);
+    expect(flags('carWheels')).toEqual(shared);
+  });
+
+  describe('type a column the chart gives no type', () => {
+    const typesOf = (json: Json[], chart: DecomposeChart) => {
+      const rljson = fromJson(json, chart) as any;
+      const cfg = rljson.tableCfgs._data.find(
+        (c: any) => c.key === 'carGeneral',
+      );
+      return Object.fromEntries(cfg.columns.map((c: any) => [c.key, c.type]));
+    };
+
+    it('by the first value it finds', () => {
+      const types = typesOf(
+        [
+          { id: 'a', model: 'X', year: null, electric: true },
+          { id: 'b', model: 'Y', year: 2021, electric: false },
+        ],
+        {
+          _sliceId: 'id',
+          _name: 'Car',
+          general: ['model', 'year', 'electric'],
+        },
+      );
+      expect(types).toEqual({
+        _hash: 'string',
+        model: 'string',
+        year: 'number',
+        electric: 'boolean',
+      });
+    });
+
+    it('as string when no item has a value', () => {
+      const types = typesOf([{ id: 'a', model: 'X' }], {
+        _sliceId: 'id',
+        _name: 'Car',
+        general: ['model', 'year'],
+      });
+      expect(types.year).toBe('string');
+    });
+
+    it('but keeps the type the chart gives', () => {
+      const types = typesOf([{ id: 'a', year: 2021 }], {
+        _sliceId: 'id',
+        _name: 'Car',
+        general: [{ origin: 'year', destination: 'year', type: 'string' }],
+      });
+      expect(types.year).toBe('string');
     });
   });
 });

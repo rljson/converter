@@ -10,8 +10,8 @@
         "_hash": "RD8MjfsilUaUdIPb_XoMIN"
       }
     ],
-    "_hash": "Hgrdt2eXkrC4ON8pIWuwTF",
-    "tableCfg": "gAxCHxPeNOglk6QY5UTBIj"
+    "_hash": "19r6YkqhjH8X9i1mNcxvoO",
+    "tableCfg": "0nnsUg8ZsfdUxeLTkFjOmw"
   },
   "fruitColor": {
     "_data": [
@@ -21,8 +21,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "mc3BXn-NTpuwVu7Jz4qb5Q",
-    "tableCfg": "8c4VcuM0QnPh9hs0HngHkL"
+    "_hash": "64PcCwycQCbLFxgpBpy0v4",
+    "tableCfg": "1rtmKhEtI8oicLLQB9E_px"
   },
   "fruitTaste": {
     "_data": [
@@ -36,8 +36,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "7MBC97hQRKlRO0I7veXPMR",
-    "tableCfg": "NeZcIDQ8IX5IEPPsQVGaB3"
+    "_hash": "n5dmEj1n2qdz23mxDSlrcH",
+    "tableCfg": "LwiRCSe1rLDtA6knhcuAte"
   },
   "fruitRetailInfo": {
     "_data": [
@@ -53,8 +53,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "LAB0Gex9u51pIG7LXfwoK5",
-    "tableCfg": "x9iLC4pTEeqBCR6-AuxAAr"
+    "_hash": "v9iPfaZgMJmzVqgeCq1a3Y",
+    "tableCfg": "ganwkOoVRYCPA6Vf79dU1P"
   },
   "fruitNutrients": {
     "_data": [
@@ -76,8 +76,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "5qPIkbQSai0OF6lo7iAnH7",
-    "tableCfg": "UnSj8O0koOmWon4xKmfHzx"
+    "_hash": "uw-HxnIM8NCOdtgvF6NnSI",
+    "tableCfg": "k6qHGMtlememBySbiNseBT"
   },
   "fruitUsesRefs": {
     "_data": [
@@ -101,8 +101,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "3s8LETFGu7tzN4RkoanD_7",
-    "tableCfg": "JwRK6wu0rnv-rGcbnbd39K"
+    "_hash": "XRy9btB3WVcm0ZvTG9-M9N",
+    "tableCfg": "yDnkaYJMm5Q8-4XO3xPrrJ"
   },
   "fruitColorLayer": {
     "_type": "layers",
@@ -324,8 +324,8 @@
         "_hash": "bC9Vt-XN49-wdf7HrS9Nvh"
       }
     ],
-    "_hash": "peOfgkkh3lFyvaFOJBLHju",
-    "tableCfg": "akuvy10JaKYh8ZlaBK5BmQ"
+    "_hash": "w4f4O_ExVZlghrNm1q0eQZ",
+    "tableCfg": "qeJbjVHtB03rTWaQV07veT"
   },
   "fruitUsesLayer": {
     "_type": "layers",
@@ -373,8 +373,8 @@
         "_hash": "BIfZ1Gsktse7kCt7D-XLZO"
       }
     ],
-    "_hash": "ODDccgoZH1-_Z401TjLDuZ",
-    "tableCfg": "xsoTDCCLe_BboKx7nkLi-5"
+    "_hash": "Ha3gQXPmOZtYSxmRymVees",
+    "tableCfg": "9sMg832TrC-As60WiB0Lc1"
   },
   "fruitShapesLayer": {
     "_type": "layers",
@@ -426,8 +426,8 @@
         "_hash": "XuALpNVLwV2Ju9CK2X1nfr"
       }
     ],
-    "_hash": "iDsdGurl00Ey5noFr0km7k",
-    "tableCfg": "Icw0DGNpqFMMyGDWH_rRhK"
+    "_hash": "5Vz5v0N_mHK5DmEbnF5jcu",
+    "tableCfg": "DwzvEizVjA-lCKZLWPpV_t"
   },
   "usesFurther": {
     "_data": [
@@ -440,8 +440,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "XGaY_v_4BgtOzKTzTypi35",
-    "tableCfg": "3qZneXa5DegJwXWCzR_Tr6"
+    "_hash": "9OJxBgsyKLuekyYAkAtxUC",
+    "tableCfg": "2bO66X0Kgd6lSrMSRdDePg"
   },
   "usesFurtherLayer": {
     "_type": "layers",
@@ -529,8 +529,8 @@
         "_hash": "91lDUK9V87z4dsqqm_AJ9n"
       }
     ],
-    "_hash": "SkNPxHF0TAFjI4oYECWdqZ",
-    "tableCfg": "byXvbIVn6PpyLDUvJgvvWY"
+    "_hash": "O5gg8kW7RUaxDj2PC2bRtD",
+    "tableCfg": "AcgDaKLE9_MHVh_jZiFpV_"
   },
   "shapesDetails": {
     "_data": [
@@ -540,8 +540,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "AgtDb_SprJ3vexDhtlbwyI",
-    "tableCfg": "jWPWtkWHYLL1FhnwNW4yg5"
+    "_hash": "XYEc5mb4UdgeK8wI-mInL6",
+    "tableCfg": "D-XMFIzBjx7p0mmNO21yiC"
   },
   "shapesDetailsLayer": {
     "_type": "layers",
@@ -1328,8 +1328,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "8c4VcuM0QnPh9hs0HngHkL"
+        "isShared": true,
+        "_hash": "1rtmKhEtI8oicLLQB9E_px"
       },
       {
         "key": "fruitColorInsertHistory",
@@ -1430,8 +1430,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "NeZcIDQ8IX5IEPPsQVGaB3"
+        "isShared": true,
+        "_hash": "LwiRCSe1rLDtA6knhcuAte"
       },
       {
         "key": "fruitTasteInsertHistory",
@@ -1531,16 +1531,16 @@
           },
           {
             "key": "edible",
-            "type": "string",
+            "type": "boolean",
             "titleLong": "Edible",
             "titleShort": "edible",
-            "_hash": "IE2oL5bDxruoi1swfG3ZSf"
+            "_hash": "Zum-9y4kEiax2o3wDZ6YEb"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "x9iLC4pTEeqBCR6-AuxAAr"
+        "isShared": true,
+        "_hash": "ganwkOoVRYCPA6Vf79dU1P"
       },
       {
         "key": "fruitRetailInfoInsertHistory",
@@ -1641,8 +1641,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "UnSj8O0koOmWon4xKmfHzx"
+        "isShared": true,
+        "_hash": "k6qHGMtlememBySbiNseBT"
       },
       {
         "key": "fruitNutrientsInsertHistory",
@@ -1784,8 +1784,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "JwRK6wu0rnv-rGcbnbd39K"
+        "isShared": true,
+        "_hash": "yDnkaYJMm5Q8-4XO3xPrrJ"
       },
       {
         "key": "fruitUsesRefsInsertHistory",
@@ -2156,8 +2156,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "gAxCHxPeNOglk6QY5UTBIj"
+        "isShared": true,
+        "_hash": "0nnsUg8ZsfdUxeLTkFjOmw"
       },
       {
         "key": "fruitSliceIdInsertHistory",
@@ -2263,8 +2263,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "akuvy10JaKYh8ZlaBK5BmQ"
+        "isShared": true,
+        "_hash": "qeJbjVHtB03rTWaQV07veT"
       },
       {
         "key": "fruitUsesInsertHistory",
@@ -2507,8 +2507,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "xsoTDCCLe_BboKx7nkLi-5"
+        "isShared": true,
+        "_hash": "9sMg832TrC-As60WiB0Lc1"
       },
       {
         "key": "fruitShapesInsertHistory",
@@ -2875,16 +2875,16 @@
           },
           {
             "key": "fermentation",
-            "type": "string",
+            "type": "boolean",
             "titleLong": "Fermentation",
             "titleShort": "fermentation",
-            "_hash": "LM3W6NrhipBhVUxlNar9jN"
+            "_hash": "Ae1mLlGK11iWAzvqY-Z32i"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "3qZneXa5DegJwXWCzR_Tr6"
+        "isShared": true,
+        "_hash": "2bO66X0Kgd6lSrMSRdDePg"
       },
       {
         "key": "usesFurtherInsertHistory",
@@ -3255,8 +3255,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "Icw0DGNpqFMMyGDWH_rRhK"
+        "isShared": true,
+        "_hash": "DwzvEizVjA-lCKZLWPpV_t"
       },
       {
         "key": "usesSliceIdInsertHistory",
@@ -3486,16 +3486,16 @@
           },
           {
             "key": "stem",
-            "type": "string",
+            "type": "boolean",
             "titleLong": "Stem",
             "titleShort": "stem",
-            "_hash": "7GMm24V_9dIAeWUE4GWH-Y"
+            "_hash": "vyNuhiUETLnMuARpbY76Fn"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "jWPWtkWHYLL1FhnwNW4yg5"
+        "isShared": true,
+        "_hash": "D-XMFIzBjx7p0mmNO21yiC"
       },
       {
         "key": "shapesDetailsInsertHistory",
@@ -3866,8 +3866,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "byXvbIVn6PpyLDUvJgvvWY"
+        "isShared": true,
+        "_hash": "AcgDaKLE9_MHVh_jZiFpV_"
       },
       {
         "key": "shapesSliceIdInsertHistory",
@@ -3948,7 +3948,7 @@
         "_hash": "IWG1ZVnqpXvS04nWib9kZ4"
       }
     ],
-    "_hash": "MZB7bgasDraVQXFrKO9i4f"
+    "_hash": "B7EHjYtsxY7PA1GZmSSxVU"
   },
-  "_hash": "EFyMUXBzAUrl-QHRIVwK2G"
+  "_hash": "RmLBWQe6yUF1LcVfH69TSs"
 }

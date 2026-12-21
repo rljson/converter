@@ -303,6 +303,16 @@ Without `keepFalsy`, the same definition would produce a `mileage`
 component with no `mileage` property at all. `null` and `undefined` are
 always treated as absent, regardless of `keepFalsy`.
 
+##### Column Types
+
+A property definition with a `type` gives its column that type. Without one,
+the column takes the type of the first value the items have for it: `number`
+or `boolean`, otherwise `string`. A column no item has a value for is typed
+`string`.
+
+The table configs of components and slice ids are shared (`isShared: true`),
+like those of layers and cakes.
+
 ##### Array Values (As-Is)
 
 When a component property points **directly** at an array in your source data,

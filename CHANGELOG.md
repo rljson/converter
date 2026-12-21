@@ -2,6 +2,18 @@
 
 ## [Unreleased]
 
+### Table configs the validator accepts
+
+- The table configs of components, slice ids and relations are shared
+  (`isShared: true`), like those of layers and cakes. Before, they set none
+  of `isRoot`, `isHead` and `isShared`, which the validator refuses once a
+  table is linked to its config.
+- A column the chart gives no `type` takes the type of the first value the
+  items have for it: `number` or `boolean`, otherwise `string`. Before,
+  every such column was `string`, also for numbers.
+- The goldens follow: the hashes of table configs and tables change, the
+  hashes of rows stay.
+
 ### toJson gives an Rljson back as JSON
 
 - `toJson(rljson, chart)` converts an Rljson made by `fromJson` back into

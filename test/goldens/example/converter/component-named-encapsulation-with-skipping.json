@@ -10,8 +10,8 @@
         "_hash": "_nk8S8AyHcfQkgZB4h7np7"
       }
     ],
-    "_hash": "1rpYtBgvbwjpxWRubY4PLG",
-    "tableCfg": "4yM_dWqrCcWxWyt93d4LJx"
+    "_hash": "AK8jz19Bae-14mpQtLn4fg",
+    "tableCfg": "e_K7VMZgqhLN-af4SWSvtR"
   },
   "carManufacturer": {
     "_data": [
@@ -21,8 +21,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "5G281I1aik1e85T2P3HTIk",
-    "tableCfg": "KGIbzSm1TAVuOyAVWgTYdh"
+    "_hash": "SCFhYo3nu1TqW0XIClVjVl",
+    "tableCfg": "ggZEGCbAAAnXxcwgc3KaUD"
   },
   "carLength": {
     "_data": [
@@ -36,8 +36,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "Zjq-feb-kyBGJRLB_lvh0d",
-    "tableCfg": "YYrt-fP8Rg8b3xTKEHEJz3"
+    "_hash": "mr2jSU-6aKskdj-JmHeKN0",
+    "tableCfg": "jYm-PFJp_FCIlPWQAVQ5t7"
   },
   "carWidth": {
     "_data": [
@@ -51,8 +51,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "iD1e0NFmWOQ0fAEEjwzHLR",
-    "tableCfg": "aZHmo4nmJsKVLdAPrk-s7C"
+    "_hash": "fxQCJhPuYuo1AeeS17Oix0",
+    "tableCfg": "QgJEZ5faqxLK-sxBBQ7ZUC"
   },
   "carHeight": {
     "_data": [
@@ -66,8 +66,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "TpaOlTzCXzyQGRf9JD40iM",
-    "tableCfg": "nS6-OoiZREN9-ZK5-fEp2G"
+    "_hash": "GiggUiCIp3c7pdE6mxqat-",
+    "tableCfg": "7Mp6rTQXCgy4kG8vLr0acT"
   },
   "carDimension": {
     "_data": [
@@ -85,8 +85,8 @@
       }
     ],
     "_type": "components",
-    "_hash": "CJmBmsQGM7PoPONofYiM39",
-    "tableCfg": "e7VlSgS1YuVKF0RShyjgKJ"
+    "_hash": "TN0SvLyeNgT8FSu7xAAh2-",
+    "tableCfg": "MZ_t2Yypk1H6R0nggZkxhX"
   },
   "carManufacturerLayer": {
     "_type": "layers",
@@ -511,8 +511,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "KGIbzSm1TAVuOyAVWgTYdh"
+        "isShared": true,
+        "_hash": "ggZEGCbAAAnXxcwgc3KaUD"
       },
       {
         "key": "carManufacturerInsertHistory",
@@ -605,16 +605,16 @@
           },
           {
             "key": "length",
-            "type": "string",
+            "type": "number",
             "titleLong": "Length",
             "titleShort": "length",
-            "_hash": "2Kme74xf2-jm7mYI0no6Nc"
+            "_hash": "tDzHDbDNI1ZH4qG0LS6oss"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "YYrt-fP8Rg8b3xTKEHEJz3"
+        "isShared": true,
+        "_hash": "jYm-PFJp_FCIlPWQAVQ5t7"
       },
       {
         "key": "carLengthInsertHistory",
@@ -707,16 +707,16 @@
           },
           {
             "key": "width",
-            "type": "string",
+            "type": "number",
             "titleLong": "Width",
             "titleShort": "width",
-            "_hash": "baaV8n1VJPDqU56VS1vk9O"
+            "_hash": "VOw_HLVhdEWNDTPbBbqAtl"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "aZHmo4nmJsKVLdAPrk-s7C"
+        "isShared": true,
+        "_hash": "QgJEZ5faqxLK-sxBBQ7ZUC"
       },
       {
         "key": "carWidthInsertHistory",
@@ -809,16 +809,16 @@
           },
           {
             "key": "height",
-            "type": "string",
+            "type": "number",
             "titleLong": "Height",
             "titleShort": "height",
-            "_hash": "ektPvbfw1vD33hNHKunU2K"
+            "_hash": "HZTIzG2BJyP7m9NbTEEC38"
           }
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "nS6-OoiZREN9-ZK5-fEp2G"
+        "isShared": true,
+        "_hash": "7Mp6rTQXCgy4kG8vLr0acT"
       },
       {
         "key": "carHeightInsertHistory",
@@ -948,8 +948,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "e7VlSgS1YuVKF0RShyjgKJ"
+        "isShared": true,
+        "_hash": "MZ_t2Yypk1H6R0nggZkxhX"
       },
       {
         "key": "carDimensionInsertHistory",
@@ -1320,8 +1320,8 @@
         ],
         "isHead": false,
         "isRoot": false,
-        "isShared": false,
-        "_hash": "4yM_dWqrCcWxWyt93d4LJx"
+        "isShared": true,
+        "_hash": "e_K7VMZgqhLN-af4SWSvtR"
       },
       {
         "key": "carSliceIdInsertHistory",
@@ -1402,7 +1402,7 @@
         "_hash": "UeMUHTJHv8ebFDiO2nl1Ga"
       }
     ],
-    "_hash": "5bDkTG1EsZJ0onoRoR5Iot"
+    "_hash": "vWv_cJ1wDaW0ypw-8ECrpY"
   },
-  "_hash": "wT_RAbNexnTV6UIymghZW6"
+  "_hash": "-qY4l1wthGenLSKsRLndYf"
 }
